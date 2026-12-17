@@ -1,0 +1,18 @@
+
+# Initialize Git
+git init
+
+# Add project files
+git add .
+
+# Commit changes
+git commit -m "Initial commit"
+
+# Set main branch
+git branch -M main
+
+# Connect to GitHub
+git remote add origin https://github.com/YOUR-USERNAME/time-zone-converter.git
+
+# Push to GitHub
+git push -u origin main
